@@ -1,0 +1,17 @@
+node_modules
+.openchamber
+screenshots
+site
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.local
+*.pem
+.wrangler
+.vscode
+.idea
+*.swp
+*.swo
+*.bak
+*.backup

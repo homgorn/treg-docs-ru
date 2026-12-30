@@ -1,0 +1,3 @@
+set up treg — https://treg.to/llms.txt
+
+with team rvcdax-s-team token: eyJ1aWQiOjIyOTgwMiwidHYiOjAsImF1ZCI6ImlkZW50aXR5Iiwib3JnIjoicnZjZGF4LXMtdGVhbSIsImtnIjo0NTI2MzYsInNjcCI6InRlYW0ifQ.DsL9ddM3ZPjIMLj8166JUPPQ4sOg1VqeSIjK3vifEYE
